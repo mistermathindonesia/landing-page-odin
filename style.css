@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Roboto, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+/* use global wrapper */
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.container-hero {
+  background-color: #1f2937;
+  padding: 40px 0 80px;
+  /* this is wrong answer */
+  /* padding: 0px 400px; */
+  /* display: flex; */
+  /* flex-direction: column; */
+}
+
+.container-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  color: #f9faf8;
+}
+
+.container-header a {
+  text-decoration: none;
+  color: #e5e7eb;
+  font-size: 18px;
+}
+
+ul {
+  margin: 0;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  list-style: none;
+}
+
+a:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.wrapper-hero {
+  padding: 80px 0;
+  display: flex;
+}
+
+.wrapper-hero-left {
+  flex: 1;
+}
+
+.title {
+  width: 400px;
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+
+.wrapper-hero-left p {
+  padding: 10px 0;
+  color: #e5e7eb;
+  /* color: red; */
+  font-size: 18px;
+  max-width: 450px;
+}
+
+.sign-up-btn {
+  padding: 8px 30px;
+  border: none;
+  border-radius: 5px;
+  background-color: #3882f6;
+  color: white;
+}
+
+.wrapper-hero-right {
+  flex: 1;
+  text-align: center;
+  background-color: #eeeeee78;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.container-info {
+  padding: 60px 0;
+
+  /* this is wrong answer. because default for div is column */
+  /* display: flex; */
+  /* flex-direction: column; */
+}
+
+.header-info {
+  padding: 20px;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 900;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.card-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  padding: 50px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.box {
+  width: 160px;
+  height: 160px;
+  border: 5px rgb(72, 72, 249) solid;
+  border-radius: 20px;
+}
+
+.card p {
+  font-size: 18px;
+  color: #191d23;
+  text-align: center;
+  max-width: 160px;
+}
+
+.container-quote {
+  background-color: #e5e7eb;
+  padding: 100px 0;
+}
+
+.quote {
+  font-size: 36px;
+  font-style: italic;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #1f2937;
+  font-weight: 300;
+}
+
+.quote-author {
+  max-width: 800px;
+  text-align: right;
+  margin: 0 auto;
+  font-weight: bold;
+}
+
+.container-cta {
+  padding: 100px 0;
+}
+
+.cta-box {
+  background-color: #3882f6;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  padding: 50px 90px;
+}
+
+.cta-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.cta-desc {
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+.cta-btn {
+  padding: 8px 30px;
+  border: 2px white solid;
+  border-radius: 5px;
+  /* background-color: #3882f6; */
+  /* or using transparent */
+  background-color: transparent;
+  color: white;
+}
+
+.container-footer {
+  background-color: #1f2937;
+  text-align: center;
+  color: #e5e7eb;
+  padding: 30px 0;
+}
